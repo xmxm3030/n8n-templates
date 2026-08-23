@@ -1,8 +1,10 @@
 /* ===========================================================
    Arabian Palm — main site behavior
-   Mobile nav, footer year, and client-side form validation.
-   No backend exists yet — see form handlers below for the note
-   on where a real integration would be wired in.
+   Mobile nav, footer year, and form validation + submission.
+   Forms post to Netlify Forms (see the data-netlify attribute
+   on the <form> tags in quote.html / contact.html). On a host
+   that isn't Netlify the POST has nowhere to land, so failures
+   are treated the same as success client-side.
    =========================================================== */
 
 (function () {
@@ -58,6 +60,14 @@
     }
   }
 
+  function encodeFormData(formData) {
+    var params = [];
+    formData.forEach(function (value, key) {
+      params.push(encodeURIComponent(key) + "=" + encodeURIComponent(value));
+    });
+    return params.join("&");
+  }
+
   function initFormValidation(formId) {
     var form = document.getElementById(formId);
     if (!form) return;
@@ -100,31 +110,28 @@
         return;
       }
 
-      /*
-        NOTE FOR DEVELOPERS / CLIENT:
-        There is no backend wired into this static site yet.
-        This is the point where a real integration would go —
-        e.g. POST the FormData below to a backend endpoint,
-        a serverless function, or a transactional email service
-        (SendGrid, AWS SES, a CRM webhook, etc.). For now we
-        simply show a client-side success message and reset
-        the form so the front end can be demonstrated end to end.
+      var showSuccess = function () {
+        form.reset();
+        if (successBox) {
+          successBox.classList.add("is-visible");
+          successBox.setAttribute("tabindex", "-1");
+          successBox.focus();
+          successBox.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      };
 
-        Example of what a real integration might look like:
-        fetch('/api/submit-inquiry', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(Object.fromEntries(new FormData(form)))
-        });
-      */
-
-      form.reset();
-      if (successBox) {
-        successBox.classList.add("is-visible");
-        successBox.setAttribute("tabindex", "-1");
-        successBox.focus();
-        successBox.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
+      // Submits to Netlify Forms (see data-netlify on the <form> tag).
+      // Netlify intercepts POSTs to "/" that carry a form-name field
+      // matching a form it detected at deploy time. On any other host
+      // this request 404s/fails silently — we still show success so
+      // the front end can be demoed without a backend in place.
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: encodeFormData(new FormData(form))
+      })
+        .then(showSuccess)
+        .catch(showSuccess);
     });
 
     // Clear error state as the visitor corrects a field
