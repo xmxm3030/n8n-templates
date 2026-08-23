@@ -1,0 +1,230 @@
+<!-- Arabian Palm — Contact Us -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title.contact">Contact Us | Arabian Palm</title>
+<meta name="description" content="Reach our trade team for procurement inquiries, tender support, or general questions." data-i18n-content="contact.hero.subtitle">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link" data-i18n="common.skipToContent">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Arabian Palm — Home">
+      <svg class="brand-mark" viewBox="0 0 42 42" role="img" aria-hidden="true">
+        <circle cx="21" cy="21" r="21" fill="#0A2540"/>
+        <path d="M21 30C21 30 21 14 12 8 12 8 22 8 21 22 21 22 21 8 30 8 30 8 21 14 21 30Z" fill="#2FA36B"/>
+        <path d="M21 30C21 30 10 26 8 18 8 18 18 16 21 26Z" fill="#0B6E4F"/>
+        <path d="M21 30C21 30 32 26 34 18 34 18 24 16 21 26Z" fill="#0B6E4F"/>
+        <rect x="14" y="30" width="14" height="3" rx="1.5" fill="#F5F7F6"/>
+      </svg>
+      <span class="brand-name">
+        Arabian Palm
+        <span class="brand-text-ar" data-i18n="brand.tagline">International General Trading</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="sectors.html" data-i18n="nav.sectors">Business Sectors</a></li>
+        <li><a href="certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="blog.html" data-i18n="nav.blog">News</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Select language" data-i18n-aria-label="common.langSwitchLabel">
+        <button type="button" data-lang-option="ar" aria-pressed="true">AR</button>
+        <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang-option="id" aria-pressed="false">ID</button>
+      </div>
+      <a href="quote.html" class="btn btn-primary header-cta" data-i18n="nav.requestQuote">Request a Quote</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-i18n-aria-label="common.menuToggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav container" id="mobile-nav" aria-label="Mobile">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="about.html" data-i18n="nav.about">About Us</a>
+    <a href="services.html" data-i18n="nav.services">Services</a>
+    <a href="sectors.html" data-i18n="nav.sectors">Business Sectors</a>
+    <a href="certifications.html" data-i18n="nav.certifications">Certifications</a>
+    <a href="blog.html" data-i18n="nav.blog">News</a>
+    <a href="contact.html" data-i18n="nav.contact" aria-current="page">Contact</a>
+    <a href="quote.html" class="btn btn-primary" data-i18n="nav.requestQuote">Request a Quote</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><span data-i18n="nav.home">Home</span> / <span data-i18n="nav.contact">Contact</span></div>
+      <h1 data-i18n="contact.hero.title">Contact Us</h1>
+      <p data-i18n="contact.hero.subtitle">Reach our trade team for procurement inquiries, tender support, or general questions.</p>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="container">
+      <div class="two-col" style="align-items:start">
+
+        <div class="form-card">
+          <div class="form-success" id="contact-form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+            <div>
+              <h3 data-i18n="contact.form.successTitle">Message Sent</h3>
+              <p data-i18n="contact.form.successDesc">Thank you for contacting Arabian Palm. Our team will respond shortly. (This is a front-end demo form; no data has been transmitted.)</p>
+            </div>
+          </div>
+
+          <!--
+            NOTE: This form has no backend yet. On submit, main.js runs
+            client-side validation and shows a success message only.
+            A real integration (API endpoint, serverless function, or
+            email service) would be wired into the JS submit handler
+            in assets/js/main.js — see the comment there.
+          -->
+          <form id="contact-form" novalidate>
+            <div class="form-grid cols-2">
+              <div class="field">
+                <label for="c-name" data-i18n="contact.form.nameLabel">Full Name<span class="required"> *</span></label>
+                <input type="text" id="c-name" name="name" data-validate="required" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name">
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="c-email" data-i18n="contact.form.emailLabel">Email Address<span class="required"> *</span></label>
+                <input type="email" id="c-email" name="email" data-validate="required email" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="name@organization.com">
+                <span class="field-error"></span>
+              </div>
+            </div>
+            <div class="field mt-6">
+              <label for="c-subject" data-i18n="contact.form.subjectLabel">Subject<span class="required"> *</span></label>
+              <input type="text" id="c-subject" name="subject" data-validate="required" data-i18n-placeholder="contact.form.subjectPlaceholder" placeholder="How can we help?">
+              <span class="field-error"></span>
+            </div>
+            <div class="field mt-6">
+              <label for="c-message" data-i18n="contact.form.messageLabel">Message<span class="required"> *</span></label>
+              <textarea id="c-message" name="message" data-validate="required" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="Write your message here"></textarea>
+              <span class="field-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block mt-6" data-i18n="contact.form.submit">Send Message</button>
+          </form>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3 data-i18n="contact.info.title">Head Office</h3>
+            <div class="contact-info-list mt-6">
+              <div class="contact-info-item">
+                <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.6 7-11.5A7 7 0 105 9.5C5 14.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+                <div><strong data-i18n="contact.info.addressLabel">Address</strong><div data-i18n="contact.info.addressValue">Riyadh, Saudi Arabia</div></div>
+              </div>
+              <div class="contact-info-item">
+                <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3a2 2 0 01-2 2C10.5 20.5 3.5 13.5 3 6a2 2 0 013-3z"/></svg></div>
+                <div><strong data-i18n="contact.info.phoneLabel">Phone</strong><div data-i18n="contact.info.phoneValue">+966 XX XXX XXXX</div></div>
+              </div>
+              <div class="contact-info-item">
+                <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 6.5l8 6.5 8-6.5"/></svg></div>
+                <div><strong data-i18n="contact.info.emailLabel">Email</strong><div data-i18n="contact.info.emailValue">info@arabianpalm.com</div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map placeholder: no Google Maps API key configured. Replace with a real embedded map. -->
+          <div class="map-placeholder mt-6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.6 7-11.5A7 7 0 105 9.5C5 14.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <strong data-i18n="contact.map.title">Our Location</strong>
+            <span data-i18n="contact.map.desc">Map placeholder — replace with an embedded live map once an API key is configured.</span>
+          </div>
+
+          <div class="card mt-6">
+            <h3 data-i18n="contact.hours.title">Business Hours</h3>
+            <table class="hours-table mt-4">
+              <tbody>
+                <tr><td data-i18n="contact.hours.weekdays">Sunday – Thursday</td><td data-i18n="contact.hours.weekdaysValue">8:00 AM – 5:00 PM</td></tr>
+                <tr><td data-i18n="contact.hours.weekend">Friday – Saturday</td><td data-i18n="contact.hours.weekendValue">Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Arabian Palm — Home">
+        <svg class="brand-mark" viewBox="0 0 42 42" role="img" aria-hidden="true">
+          <circle cx="21" cy="21" r="21" fill="#0A2540"/>
+          <path d="M21 30C21 30 21 14 12 8 12 8 22 8 21 22 21 22 21 8 30 8 30 8 21 14 21 30Z" fill="#2FA36B"/>
+          <path d="M21 30C21 30 10 26 8 18 8 18 18 16 21 26Z" fill="#0B6E4F"/>
+          <path d="M21 30C21 30 32 26 34 18 34 18 24 16 21 26Z" fill="#0B6E4F"/>
+          <rect x="14" y="30" width="14" height="3" rx="1.5" fill="#F5F7F6"/>
+        </svg>
+        <span class="brand-name">Arabian Palm</span>
+      </a>
+      <p data-i18n="footer.about">Arabian Palm is a diversified international trading house connecting government institutions and enterprises with reliable, compliant sourcing and logistics across six core sectors.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook" data-i18n-aria-label="footer.social.facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15 4h-2a4 4 0 00-4 4v2H7v3h2v7h3v-7h2.4l.6-3H12V8c0-.6.4-1 1-1h2z"/></svg></a>
+        <a href="#" aria-label="LinkedIn" data-i18n-aria-label="footer.social.linkedin"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="9" width="3" height="10"/><circle cx="5.5" cy="5.5" r="1.7"/><path d="M11 9h3v1.6c.6-1 1.7-1.8 3.3-1.8 3 0 3.7 2 3.7 4.5V19h-3v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.4-2 2.7V19h-3z"/></svg></a>
+        <a href="#" aria-label="X (Twitter)" data-i18n-aria-label="footer.social.twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+        <a href="#" aria-label="Instagram" data-i18n-aria-label="footer.social.instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.quickLinksTitle">Quick Links</h4>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="certifications.html" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="blog.html" data-i18n="nav.blog">News</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.sectorsTitle">Business Sectors</h4>
+      <ul>
+        <li><a href="sectors.html#agriculture" data-i18n="sectors.agriculture.title">Agriculture &amp; Food Products</a></li>
+        <li><a href="sectors.html#construction" data-i18n="sectors.construction.title">Building &amp; Construction Materials</a></li>
+        <li><a href="sectors.html#industrial" data-i18n="sectors.industrial.title">Industrial Equipment &amp; Machinery</a></li>
+        <li><a href="sectors.html#electronics" data-i18n="sectors.electronics.title">Electronics &amp; Technology</a></li>
+        <li><a href="sectors.html#textiles" data-i18n="sectors.textiles.title">Textiles &amp; Apparel</a></li>
+        <li><a href="sectors.html#medical" data-i18n="sectors.medical.title">Medical &amp; Consumer Supplies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.contactTitle">Head Office</h4>
+      <ul class="footer-contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.6 7-11.5A7 7 0 105 9.5C5 14.4 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="contact.info.addressValue">Riyadh, Saudi Arabia</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3a2 2 0 01-2 2C10.5 20.5 3.5 13.5 3 6a2 2 0 013-3z"/></svg><span data-i18n="contact.info.phoneValue">+966 XX XXX XXXX</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 6.5l8 6.5 8-6.5"/></svg><span data-i18n="contact.info.emailValue">info@arabianpalm.com</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Arabian Palm — <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <div class="footer-legal-links">
+      <span data-i18n="brand.tagline">International General Trading</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
